@@ -1,6 +1,16 @@
-# ClimateNet – Device 7 Firmware
+# ClimateNet 
 
-Modular ESP32 firmware for the ClimateNet environmental monitoring station (Device 7), built as part of the ClimateNet program at TUMO Labs.
+Modular ESP32 firmware for the ClimateNet environmental monitoring station (Device 7), developed as part of the **TUMO Labs × UFAR** project.
+
+## Team
+- Eliz Beglaryan
+- Elen Torosyan
+- Karmen Asatryan
+
+## Supervisors
+- Sona Arzumanyan
+- Gev Grigoryan
+- Erik Saryan
 
 ## Hardware & Sensors
 - **Microcontroller:** ESP32
