@@ -9,7 +9,7 @@
 #include "cn7_sps30.h"
 #include "cn7_ltr390.h"
 #include "cn7_rtc.h"
-#include "elen_network.h"
+#include "api_network.h"
 
 // Sensor initialization statuses
 bool bmeOK = false;
